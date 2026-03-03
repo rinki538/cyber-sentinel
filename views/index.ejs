@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cyber Sentinel</title>
+  <link href="/style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="dashboard">
+    <header>
+      <h1 class="neon-text">CYBER SENTINEL</h1>
+      <p class="subtitle">Stop threats before they reach critical zones. Save your score and climb the leaderboard!</p>
+    </header>
+
+    <div class="game-area">
+      <canvas id="gameCanvas" width="600" height="400"></canvas>
+      <div id="criticalZone" class="critical-zone"></div>
+    </div>
+
+    <div class="info-panels">
+      <div class="panel glow">
+        <span class="panel-title">SCORE</span>
+        <span id="scoreDisplay" class="panel-value">0</span>
+      </div>
+      <div class="panel glow">
+        <span class="panel-title">LEVEL</span>
+        <span id="levelDisplay" class="panel-value">1</span>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input type="text" id="username" placeholder="Enter your name" class="input-field">
+      <button id="saveBtn" class="btn">Save Score</button>
+      <a href="/scores" class="link">Leaderboard</a>
+    </div>
+
+  </div>
+
+  <script src="/script.js"></script>
+</body>
+</html>
